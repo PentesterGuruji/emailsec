@@ -1,0 +1,14 @@
+[project]
+name = "emailsec"
+version = "0.1.0"
+description = "Minimal SPF/DMARC audit tool for penetration testers"
+requires-python = ">=3.9"
+dependencies = [
+    "dnspython>=2.4.0",
+]
+
+[project.scripts]
+emailsec = "emailsec.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
